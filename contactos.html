@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Turismo de Cayambe</title>
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+      
+        <div class="titulo">
+            <img src="DOMENCA.png" usemap="#mapa" alt="Turismo de Cayambe">
+        </div>
+
+        <map name="mapa">
+            <area shape="rect" coords="0,0,300,150" href="index.html" alt="Inicio">
+            <area shape="rect" coords="300,0,600,150" href="#informacion" alt="Información">
+        </map>
+
+     
+        <div class="menu">
+            <ul class="lista">
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="turismo.html">Turismo</a></li>
+                <li><a href="cultura.html">Cultura</a></li>
+                <li><a href="gastronomía.html">Gastronomía</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </div>
+
+    
+        <div class="bienvenido">
+
+            <h2>Bienvenidos a Cayambe</h2>
+
+            <img class="susti"
+                 src="unnamed.webp"
+                 alt="Imagen de Cayambe"
+                 onmouseover="this.src='diabluma.webp'"
+                 onmouseout="this.src='Cayambe-10-min.jpg'">
+
+            <p>
+                Bienvenidos a Cayambe, un hermoso lugar lleno de
+                cultura, tradición, paisajes naturales y deliciosa
+                gastronomía. Conoce sus atractivos turísticos y
+                descubre todo lo que este maravilloso cantón ofrece.
+            </p>
+
+        </div>
+
+        <div class="informacion" id="informacion">
+
+            <h1>Índice</h1>
+
+            <ol>
+                <li><a href="#Introducción">Introducción</a></li>
+                <li><a href="#Lugares">Lugares Turísticos</a></li>
+                <li><a href="#Gastronomía">Gastronomía</a></li>
+            </ol>
+
+            
+            <h2 id="Introducción">1. Introducción</h2>
+
+            <p>
+                Cayambe, reconocido como Pueblo Mágico de Ecuador,
+                es un cantón ubicado en la provincia de Pichincha.
+                Se caracteriza por sus hermosos paisajes, sus
+                tradiciones, su cultura y la amabilidad de su gente.
+                Es un destino ideal para conocer la naturaleza,
+                disfrutar de sus fiestas y descubrir su historia.
+            </p>
+
+            <h2 id="Lugares">2. Lugares Turísticos</h2>
+
+            <p>
+                Cayambe cuenta con diferentes atractivos turísticos
+                que permiten disfrutar de la naturaleza y conocer
+                sus paisajes. Entre sus lugares más representativos
+                se encuentra el nevado Cayambe, que destaca por su
+                belleza natural y sus impresionantes montañas.
+
+                También es famosa su parada obligatoria para degustar
+                los típicos bizcochos de Cayambe acompañados de queso
+                de hoja y chocolate caliente, elaborados en históricos
+                obradores como la Fábrica de Bizcochos.
+            </p>
+
+            <h4 id="Gastronomía">3. Gastronomía</h4>
+
+            <p>
+                La gastronomía de Cayambe es reconocida por sus
+                sabores tradicionales. Entre sus comidas típicas
+                encontramos las papas con cuy, un plato tradicional
+                de festividades y de gran arraigo en la cultura
+                de sus habitantes.
+
+                También se destacan los famosos bizcochos de Cayambe,
+                que se acompañan con queso de hoja y chocolate caliente.
+            </p>
+
+        </div>
+
+        
+        <div class="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <form id="formulario">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+
+            </form>
+
+        </div>
+
+        
+        <div class="pie">
+
+            <p>Gracias por visitar nuestra página turística de Cayambe.</p>
+
+            <img src="pie de pagina.png" alt="Pie de página de Cayambe">
+
+        </div>
+
+    </div>
+
+</body>
+</html>
